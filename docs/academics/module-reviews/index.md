@@ -8,10 +8,10 @@ keywords: [module reviews, course reviews, ntu, computing, scds]
 # About Module Reviews
 
 :::info
-This is a comprehensive collection of module reviews enhanced with GPT-4 for better clarity and readability. Each review provides authentic student perspectives on NTU's computing modules.
+This is a comprehensive collection of module reviews written by students. Each review provides merged student reviews on NTU's computing modules.
 :::
 
-Welcome to our enhanced collection of student-authored module reviews for NTU's computing programs. These reviews have been processed using AI to improve clarity while preserving authentic student voices and experiences.
+Welcome to our collection of student-authored module reviews for NTU's computing programs. These reviews provide authentic student voices and experiences.
 
 ## What You'll Find Here
 
@@ -44,14 +44,6 @@ Our reviews use a box-based rating system instead of stars to clearly show quant
 
 - 🟢 **Quality Metrics** (Lecture Clarity, Content Relevance) - Higher is better
 - 🟠🟣🔴 **Quantity Metrics** (Difficulty, Workload, Team Dependency) - Shows intensity level
-
-## Enhanced with AI
-
-All reviews have been enhanced using GPT-4 to:
-- Improve grammar and clarity while preserving original content
-- Merge multiple reviews for the same module when available
-- Maintain authentic student voices and experiences
-- Present information in a clear, structured format
 
 ## Share Your Experience
 
