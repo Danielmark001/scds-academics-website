@@ -7,6 +7,10 @@ keywords: [module reviews, course reviews, ntu, computing, scds]
 
 # About Module Reviews
 
+:::warning Last updated in 2024
+These module reviews were last updated in **2024**. Module content, instructors, assessment structure, and workload may have changed since then. Please treat the information here as a general guide and verify the latest details with official NTU sources before making decisions.
+:::
+
 :::info
 This is a comprehensive collection of module reviews written by students. Each review provides merged student reviews on NTU's computing modules.
 :::
