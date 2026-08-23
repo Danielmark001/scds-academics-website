@@ -8,7 +8,7 @@ const FeatureList = [
     img: require('@site/static/img/scds-club-logo.png').default,
     description: (
       <>
-        Access comprehensive module reviews, past year paper solutions, and academic resources 
+        Access past year paper solutions, course guides, and academic resources
         to excel in your computing studies.
       </>
     ),

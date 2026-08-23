@@ -108,10 +108,6 @@ const config = {
             title: 'Academics',
             items: [
               {
-                label: 'Module Reviews',
-                to: '/docs/academics/module-reviews',
-              },
-              {
                 label: 'PYP Solutions',
                 to: '/docs/academics/pyp-solutions',
               },
